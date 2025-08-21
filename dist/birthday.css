@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  background: #020202;
+  cursor: crosshair;
+}
+
+canvas {
+  display: block;
+}
+
+.birthday-text {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: #fff;
+  font-family: "Source Sans Pro";
+  width: 80%;
+  z-index: 10;
+}
+.birthday-text h1 {
+  font-size: 5em;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+.birthday-text p {
+  font-size: 1.5em;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+.birthday-text .buttons-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+}
+.birthday-text .birthday-btn {
+  font-size: 1.2em;
+  padding: 12px 24px;
+  background-color: #b38c52;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.birthday-text .birthday-btn:hover {
+  background-color: #947042;
+}
+
+/*# sourceMappingURL=birthday.css.map */

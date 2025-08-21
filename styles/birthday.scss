@@ -1,0 +1,57 @@
+$color_1: #fff;
+$font-family_1: "Source Sans Pro";
+
+body {
+  margin: 0;
+  background: #020202;
+  cursor: crosshair;
+}
+canvas {
+  display: block;
+}
+
+.birthday-text {
+  position: absolute; // mantém sobre o canvas
+  top: 20%; // distancia do topo
+  left: 50%; // centralizado horizontalmente
+  transform: translateX(-50%);
+  text-align: center;
+  color: $color_1;
+  font-family: $font-family_1;
+  width: 80%; // opcional: limita largura do texto
+  z-index: 10; // acima do canvas
+
+  h1 {
+    font-size: 5em;
+    font-weight: 900;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 1.5em;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+
+  .buttons-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+}
+
+.birthday-btn {
+  font-size: 1.2em;
+  padding: 12px 24px;
+  background-color: #b38c52;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  &:hover {
+    background-color: #947042;
+  }
+}
+}

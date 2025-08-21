@@ -1,0 +1,20 @@
+{
+  "name": "meu-projeto-vue",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "sass styles/style.scss:dist/style.css && sass styles/birthday.scss:dist/birthday.css",
+    "watch:css": "sass --watch styles/style.scss:dist/style.css",
+    "build:js": "babel src --out-dir dist",
+    "build": "npm run build:css && npm run build:js"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.0.0",
+    "@babel/core": "^7.0.0",
+    "@babel/preset-env": "^7.0.0",
+    "sass": "^1.90.0"
+  },
+  "dependencies": {
+    "vue": "^3.5.18"
+  }
+}
